@@ -1,0 +1,227 @@
+  <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f7fc;
+            color: #222;
+        }
+
+        header {
+            background: #101d35;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #48a9ff;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #48a9ff;
+        }
+
+        .inicio {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 10%;
+            gap: 40px;
+        }
+
+        .inicio-texto {
+            max-width: 600px;
+        }
+
+        .inicio-texto h3 {
+            color: #1686dc;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .inicio-texto h1 {
+            font-size: 48px;
+            color: #101d35;
+            margin-bottom: 15px;
+        }
+
+        .inicio-texto p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #555;
+        }
+
+        .botao {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #1686dc;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: #101d35;
+        }
+
+        .foto {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: #d9eaff;
+            border: 7px solid white;
+            box-shadow: 0 5px 25px #0002;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1686dc;
+            font-size: 18px;
+            text-align: center;
+        }
+
+        section {
+            padding: 70px 10%;
+        }
+
+        .titulo {
+            text-align: center;
+            color: #101d35;
+            font-size: 32px;
+            margin-bottom: 40px;
+        }
+
+        .sobre {
+            background: white;
+            text-align: center;
+        }
+
+        .sobre p {
+            max-width: 800px;
+            margin: auto;
+            line-height: 1.8;
+            font-size: 17px;
+            color: #555;
+        }
+
+        .habilidades {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .habilidade {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px #0001;
+            transition: 0.3s;
+        }
+
+        .habilidade:hover {
+            transform: translateY(-7px);
+        }
+
+        .habilidade h3 {
+            color: #1686dc;
+            margin-bottom: 10px;
+        }
+
+        .habilidade p {
+            color: #666;
+        }
+
+        .projetos {
+            background: white;
+        }
+
+        .projetos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .projeto {
+            background: #f4f7fc;
+            padding: 25px;
+            border-radius: 12px;
+            border-left: 5px solid #1686dc;
+        }
+
+        .projeto h3 {
+            color: #101d35;
+            margin-bottom: 12px;
+        }
+
+        .projeto p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .contato {
+            text-align: center;
+        }
+
+        .contato p {
+            margin: 15px 0;
+            color: #555;
+            font-size: 17px;
+        }
+
+        footer {
+            background: #101d35;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+
+            .inicio {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 50px;
+            }
+
+            .inicio-texto h1 {
+                font-size: 36px;
+            }
+
+            .foto {
+                width: 220px;
+                height: 220px;
+            }
+        }
+    </style>
